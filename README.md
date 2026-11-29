@@ -221,6 +221,10 @@ Debug builds provide a few development conveniences that are omitted from Releas
 
 The Shift+C comparison capture keeps its clean source images in the Git-ignored `local/screenshots/` directory and overwrites the tracked README comparison image only after both renderer captures succeed.
 
+## Also from DeanTheCoder
+
+If you enjoyed seeing familiar pixel art under new lighting, try Golden Axe. Ride a dragon through the arcade campaign with firelight, drifting smoke and the original soundtrack. [Play Golden Axe for Windows and Mac](https://github.com/deanthecoder/GoldenAxe)
+
 ## License
 
 Licensed under the MIT License. See [LICENSE](LICENSE) for details.
