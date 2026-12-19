@@ -225,6 +225,10 @@ The Shift+C comparison capture keeps its clean source images in the Git-ignored 
 
 If you enjoyed seeing familiar pixel art under new lighting, try Golden Axe. Ride a dragon through the arcade campaign with firelight, drifting smoke and the original soundtrack. [Play Golden Axe for Windows and Mac](https://github.com/deanthecoder/GoldenAxe)
 
+## Support
+
+If you've enjoyed this project, you can [buy me a coffee](https://buymeacoffee.com/deanthecoder) and help fuel my next questionable programming decision. ☕
+
 ## License
 
 Licensed under the MIT License. See [LICENSE](LICENSE) for details.
